@@ -1,0 +1,6 @@
+tensorflow
+streamlit
+plotly
+opencv-python
+pillow
+numpy

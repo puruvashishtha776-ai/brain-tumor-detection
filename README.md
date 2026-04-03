@@ -64,7 +64,7 @@ pip install -r requirements.txt
 The model file (`brain_tumor_model.h5`) is too large for GitHub.
 Download it from Google Drive and place it in the project root folder:
 
-📥 **[Download brain_tumor_model.h5](YOUR_GOOGLE_DRIVE_LINK_HERE)**
+📥 **[Download brain_tumor_model.h5](https://drive.google.com/file/d/1fmFS7rLbKpdpRonvrs7BOrl8l_yHiMxa/view?usp=drive_link)**
 
 ### 4. Run the app
 ```bash
